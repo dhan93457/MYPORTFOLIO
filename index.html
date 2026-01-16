@@ -2,380 +2,74 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dhanush Mohanasundaram - Software Development Engineer Portfolio">
   <title>Dhanush Mohanasundaram | Portfolio</title>
-
-  <style>
-    /* ========== RESET ========== */
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: "Inter", system-ui, sans-serif;
-      background: linear-gradient(180deg, #ffffff 0%, #ede9fe 100%);
-      color: #111827;
-    }
-
-    /* ========== MENU ========== */
-    .top-bar {
-      position: fixed;
-      top: 24px;
-      left: 24px;
-      font-size: 14px;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      cursor: pointer;
-      z-index: 100;
-    }
-
-    .menu-items {
-      margin-top: 12px;
-      display: none;
-      flex-direction: column;
-      gap: 10px;
-      background: rgba(255,255,255,0.95);
-      backdrop-filter: blur(12px);
-      padding: 14px 18px;
-      border-radius: 12px;
-      box-shadow: 0 20px 40px rgba(109,40,217,0.15);
-    }
-
-    .menu-items a {
-      text-decoration: none;
-      font-size: 0.95rem;
-      font-weight: 600;
-      color: #111827;
-    }
-
-    .menu-items a:hover {
-      color: #6d28d9;
-    }
-
-    /* ========== HERO ========== */
-    .hero {
-  height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 24px;
-
-  background-image: linear-gradient(
-      rgba(255,255,255,0.85),
-      rgba(255,255,255,0.85)
-    ),
-    url("background.png");
-
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-}
-
-
-    .hero h1 {
-      font-size: 1.4rem;
-      color: #6b7280;
-      margin-bottom: 8px;
-    }
-
-    .hero h2 {
-      font-size: 3.2rem;
-      font-weight: 800;
-      color: #4c1d95;
-      margin-bottom: 20px;
-    }
-
-    .hero p {
-      max-width: 720px;
-      font-size: 1.1rem;
-      line-height: 1.8;
-      color: #374151;
-    }
-
-    /* ========== SECTIONS ========== */
-    section {
-      padding: 90px 22px;
-      max-width: 960px;
-      margin: auto;
-    }
-
-    section h2 {
-      font-size: 2rem;
-      text-align: center;
-      margin-bottom: 36px;
-      color: #4c1d95;
-    }
-
-    /* ========== ABOUT ========== */
-    .about-text p {
-      font-size: 1.05rem;
-      line-height: 1.9;
-      color: #374151;
-      margin-bottom: 18px;
-    }
-
-    /* ========== SKILLS ========== */
-    .skills-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 20px;
-    }
-
-    .skill-card {
-      background: #ffffff;
-      padding: 18px;
-      border-radius: 14px;
-      text-align: center;
-      font-weight: 600;
-      color: #4c1d95;
-      box-shadow: 0 10px 30px rgba(109,40,217,0.12);
-      transition: all 0.25s ease;
-      text-decoration: none !important;
-      display: block;
-      cursor: pointer;
-    }
-
-    .skill-card:link,
-    .skill-card:visited,
-    .skill-card:active {
-      color: #4c1d95;
-      text-decoration: none;
-    }
-
-    .skill-card:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 20px 40px rgba(109,40,217,0.25);
-      color: #4c1d95;
-      text-decoration: none;
-    }
-
-    /* ========== CERTIFICATIONS ========== */
-    .cert-item {
-      background: #f9fafb;
-      padding: 20px;
-      margin-bottom: 20px;
-      border-left: 4px solid #6d28d9;
-      border-radius: 8px;
-    }
-
-    .cert-item h3 {
-      font-size: 1.2rem;
-      color: #4c1d95;
-      margin-bottom: 8px;
-    }
-
-    .cert-item p {
-      font-size: 0.95rem;
-      color: #374151;
-    }
-
-    .cert-item img {
-      max-width: 100%;
-      height: auto;
-      border-radius: 8px;
-      margin: 12px 0;
-      box-shadow: 0 4px 12px rgba(109,40,217,0.15);
-    }
-
-    /* ========== CONTACT ========== */
-    .contact {
-      background: #ffffff;
-      padding: 36px 0;
-      text-align: center;
-      border-top: 1px solid #e5e7eb;
-    }
-
-    .contact h3 {
-      font-size: 0.9rem;
-      font-weight: 700;
-      letter-spacing: 0.15em;
-      margin-bottom: 16px;
-      color: #6d28d9;
-    }
-
-    .contact a {
-      margin: 0 14px;
-      text-decoration: none;
-      font-size: 0.95rem;
-      font-weight: 600;
-      color: #6d28d9;
-      position: relative;
-    }
-
-    .contact a::after {
-      content: "";
-      position: absolute;
-      left: 0;
-      bottom: -4px;
-      width: 0;
-      height: 2px;
-      background: #6d28d9;
-      transition: width 0.25s ease;
-    }
-
-    .contact a:hover::after {
-      width: 100%;
-    }
-  </style>
+  <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
 
-  <!-- MENU -->
-  <div class="top-bar" onclick="toggleMenu()">
-    ☰ MENU
+  <!-- NAVBAR -->
+  <nav class="top-bar">
+    <button class="menu-toggle" onclick="toggleMenu()">☰ MENU</button>
     <div class="menu-items" id="menu">
       <a href="#about">About</a>
       <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
     </div>
-  </div>
+  </nav>
 
-  <!-- HERO -->
-  <div class="hero">
-    <div>
+  <!-- HERO SECTION -->
+  <header class="hero">
+    <div class="hero-content">
       <h1>Welcome to</h1>
       <h2>DHANUSH MOHANASUNDARAM</h2>
       <h3>Portfolio</h3>
-         <p>
-            Software Development Engineer in progress, focused on building
-            efficient, scalable backend systems with strong problem-solving skills.
-         </p>
+      <p>Software Development Engineer in progress, focused on building efficient, scalable backend systems with strong problem-solving skills.</p>
     </div>
-  </div>
+  </header>
 
-  <!-- ABOUT -->
+  <!-- ABOUT SECTION -->
   <section id="about">
     <h2>About</h2>
     <div class="about-text">
-      <p>
-        I am a Software Development Engineer in progress with a strong focus on
-        backend systems and Data Structures & Algorithms.
-      </p>
-      <p>
-        I build scalable backend and full-stack applications while continuously
-        strengthening my engineering fundamentals through real projects.
-      </p>
-      <p>
-        Alongside SDE skills, I explore Machine Learning to build intelligent,
-        data-driven systems for production environments.
-      </p>
-      <p>
-        I am open to SDE, Backend, and Software Engineering opportunities.
-      </p>
+      <p>I am a Software Development Engineer in progress with a strong focus on backend systems and Data Structures & Algorithms.</p>
+      <p>I build scalable backend and full-stack applications while continuously strengthening my engineering fundamentals through real projects.</p>
+      <p>Alongside SDE skills, I explore Machine Learning to build intelligent, data-driven systems for production environments.</p>
+      <p>I am open to SDE, Backend, and Software Engineering opportunities.</p>
     </div>
   </section>
 
-  <!-- SKILLS -->
+  <!-- SKILLS SECTION -->
   <section id="skills">
     <h2>Skills</h2>
     <div class="skills-grid">
-      <a href="#cert-html" class="skill-card">HTML & CSS</a>
-
-      <a href="#cert-git" class="skill-card">Git</a>
-      <a href="#cert-github" class="skill-card">GitHub</a>
-      <a href="#cert-python" class="skill-card">Python</a>
-      <a href="#cert-c" class="skill-card">C</a>
-      <a href="#cert-java" class="skill-card">Java</a>
-      <a href="#cert-ai" class="skill-card">Artificial Intelligence</a>
-      <a href="#cert-problemsolving" class="skill-card">Problem Solving</a>
-      <a href="#cert-logicbuilding" class="skill-card">Logic Building</a>
-      <a href="#cert-communication" class="skill-card">Communication</a>
-      <a href="#cert-teamleadership" class="skill-card">Team Leadership</a>
+      <div class="skill-card">HTML & CSS</div>
+      <div class="skill-card">Git</div>
+      <div class="skill-card">GitHub</div>
+      <div class="skill-card">Python</div>
+      <div class="skill-card">C</div>
+      <div class="skill-card">Java</div>
+      <div class="skill-card">Artificial Intelligence</div>
+      <div class="skill-card">Problem Solving</div>
+      <div class="skill-card">Logic Building</div>
+      <div class="skill-card">Communication</div>
+      <div class="skill-card">Team Leadership</div>
     </div>
   </section>
 
-  <!-- CERTIFICATIONS -->
-  <section id="certifications">
-    <h2>Certifications</h2>
-    
-    <div class="cert-item" id="cert-html">
-      <h3>HTML Certification</h3>
-      <img src="E:\WEB-PROJECTS\WEB DEVELOPMENT - UDEMY\MYPORTFOLIO\HCL GUVI Certification - 0b9446710U844d9Mxo.png" alt="HTML Certification">
-      <p>Certification details and links will go here</p>
+  <!-- CONTACT SECTION -->
+  <footer class="contact" id="contact">
+    <h2>CONTACT</h2>
+    <div class="contact-links">
+      <a href="https://www.linkedin.com/in/dhanush-dhanush7" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/dhan93457" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://discord.com/users/dhanush_m7_79098" target="_blank" rel="noopener noreferrer">Discord</a>
+      <a href="#">Resume</a>
     </div>
+  </footer>
 
-    <div class="cert-item" id="cert-git">
-      <h3>Git Certification</h3>
-      <img src="E:\WEB-PROJECTS\WEB DEVELOPMENT - UDEMY\MYPORTFOLIO\UC-ab1e1a3e-3115-4945-baec-7c4379857934.jpg" alt="Git Certification">
-      <p>Certification details and links will go here</p>
-    </div>
-
-    <div class="cert-item" id="cert-github">
-      <h3>GitHub Certification</h3>
-      <img src="certificates/github-cert.jp" alt="GitHub Certification">
-      <p>Certification details and links will go here</p>
-    </div>
-
-    <div class="cert-item" id="cert-python">
-      <h3>Python Certification</h3>
-      <img src="certificates/python-cert.jpg" alt="Python Certification">
-      <p>Certification details and links will go here</p>
-    </div>
-
-    <div class="cert-item" id="cert-c">
-      <h3>C Certification</h3>
-      <img src="certificates/c-cert.jpg" alt="C Certification">
-      <p>Certification details and links will go here</p>
-    </div>
-
-    <div class="cert-item" id="cert-java">
-      <h3>Java Certification</h3>
-      <img src="certificates/java-cert.jpg" alt="Java Certification">
-      <p>Certification details and links will go here</p>
-    </div>
-
-    <div class="cert-item" id="cert-ai">
-      <h3>Artificial Intelligence Certification</h3>
-      <img src="certificates/ai-cert.jpg" alt="Artificial Intelligence Certification">
-      <p>Certification details and links will go here</p>
-    </div>
-
-    <div class="cert-item" id="cert-problemsolving">
-      <h3>Problem Solving Certification</h3>
-      <img src="certificates/problemsolving-cert.jpg" alt="Problem Solving Certification">
-      <p>Certification details and links will go here</p>
-    </div>
-
-    <div class="cert-item" id="cert-logicbuilding">
-      <h3>Logic Building Certification</h3>
-      <img src="certificates/logicbuilding-cert.jpg" alt="Logic Building Certification">
-      <p>Certification details and links will go here</p>
-    </div>
-
-    <div class="cert-item" id="cert-communication">
-      <h3>Communication Certification</h3>
-      <img src="certificates/communication-cert.jpg" alt="Communication Certification">
-      <p>Certification details and links will go here</p>
-    </div>
-
-    <div class="cert-item" id="cert-teamleadership">
-      <h3>Team Leadership Certification</h3>
-      <img src="certificates/teamleadership-cert.jpg" alt="Team Leadership Certification">
-      <p>Certification details and links will go here</p>
-    </div>
-  </section>
-  <div class="contact">
-    <h3>CONTACT</h3>
-    <a href="https://www.linkedin.com/in/dhanush-dhanush7" target="_blank">LinkedIn</a>
-    <a href="https://github.com/dhan93457" target="_blank">GitHub</a>
-    <a href="https://discord.com/users/dhanush_m7_79098" target="_blank">Discord</a>
-    <a href="#">Resume</a>
-  </div>
-
-  <script>
-    function toggleMenu() {
-      const menu = document.getElementById("menu");
-      menu.style.display = menu.style.display === "flex" ? "none" : "flex";
-    }
-  </script>
-
+  <script src="script.js"></script>
 </body>
 </html>
