@@ -2,9 +2,227 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Dhanush Mohanasundaram | Portfolio</title>
-  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    /* ========== RESET ========== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Inter", system-ui, sans-serif;
+      background: linear-gradient(180deg, #ffffff 0%, #ede9fe 100%);
+      color: #111827;
+    }
+
+    /* ========== MENU ========== */
+    .top-bar {
+      position: fixed;
+      top: 24px;
+      left: 24px;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      cursor: pointer;
+      z-index: 100;
+    }
+
+    .menu-items {
+      margin-top: 12px;
+      display: none;
+      flex-direction: column;
+      gap: 10px;
+      background: rgba(255,255,255,0.95);
+      backdrop-filter: blur(12px);
+      padding: 14px 18px;
+      border-radius: 12px;
+      box-shadow: 0 20px 40px rgba(109,40,217,0.15);
+    }
+
+    .menu-items a {
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: #111827;
+    }
+
+    .menu-items a:hover {
+      color: #6d28d9;
+    }
+
+    /* ========== HERO ========== */
+    .hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 24px;
+
+  background-image: linear-gradient(
+      rgba(255,255,255,0.85),
+      rgba(255,255,255,0.85)
+    ),
+    url("background.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+    .hero h1 {
+      font-size: 1.4rem;
+      color: #6b7280;
+      margin-bottom: 8px;
+    }
+
+    .hero h2 {
+      font-size: 3.2rem;
+      font-weight: 800;
+      color: #4c1d95;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      max-width: 720px;
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #374151;
+    }
+
+    /* ========== SECTIONS ========== */
+    section {
+      padding: 90px 22px;
+      max-width: 960px;
+      margin: auto;
+    }
+
+    section h2 {
+      font-size: 2rem;
+      text-align: center;
+      margin-bottom: 36px;
+      color: #4c1d95;
+    }
+
+    /* ========== ABOUT ========== */
+    .about-text p {
+      font-size: 1.05rem;
+      line-height: 1.9;
+      color: #374151;
+      margin-bottom: 18px;
+    }
+
+    /* ========== SKILLS ========== */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+    }
+
+    .skill-card {
+      background: #ffffff;
+      padding: 18px;
+      border-radius: 14px;
+      text-align: center;
+      font-weight: 600;
+      color: #4c1d95;
+      box-shadow: 0 10px 30px rgba(109,40,217,0.12);
+      transition: all 0.25s ease;
+      text-decoration: none !important;
+      display: block;
+      cursor: pointer;
+    }
+
+    .skill-card:link,
+    .skill-card:visited,
+    .skill-card:active {
+      color: #4c1d95;
+      text-decoration: none;
+    }
+
+    .skill-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 40px rgba(109,40,217,0.25);
+      color: #4c1d95;
+      text-decoration: none;
+    }
+
+    /* ========== CERTIFICATIONS ========== */
+    .cert-item {
+      background: #f9fafb;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-left: 4px solid #6d28d9;
+      border-radius: 8px;
+    }
+
+    .cert-item h3 {
+      font-size: 1.2rem;
+      color: #4c1d95;
+      margin-bottom: 8px;
+    }
+
+    .cert-item p {
+      font-size: 0.95rem;
+      color: #374151;
+    }
+
+    .cert-item img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      margin: 12px 0;
+      box-shadow: 0 4px 12px rgba(109,40,217,0.15);
+    }
+
+    /* ========== CONTACT ========== */
+    .contact {
+      background: #ffffff;
+      padding: 36px 0;
+      text-align: center;
+      border-top: 1px solid #e5e7eb;
+    }
+
+    .contact h3 {
+      font-size: 0.9rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      margin-bottom: 16px;
+      color: #6d28d9;
+    }
+
+    .contact a {
+      margin: 0 14px;
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: #6d28d9;
+      position: relative;
+    }
+
+    .contact a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0;
+      height: 2px;
+      background: #6d28d9;
+      transition: width 0.25s ease;
+    }
+
+    .contact a:hover::after {
+      width: 100%;
+    }
+  </style>
 </head>
 
 <body>
@@ -26,10 +244,10 @@
       <h1>Welcome to</h1>
       <h2>DHANUSH MOHANASUNDARAM</h2>
       <h3>Portfolio</h3>
-      <p>
-        Software Development Engineer in progress, focused on building
-        efficient, scalable backend systems with strong problem-solving skills.
-      </p>
+         <p>
+            Software Development Engineer in progress, focused on building
+            efficient, scalable backend systems with strong problem-solving skills.
+         </p>
     </div>
   </div>
 
@@ -60,6 +278,7 @@
     <h2>Skills</h2>
     <div class="skills-grid">
       <a href="#cert-html" class="skill-card">HTML & CSS</a>
+
       <a href="#cert-git" class="skill-card">Git</a>
       <a href="#cert-github" class="skill-card">GitHub</a>
       <a href="#cert-python" class="skill-card">Python</a>
@@ -79,61 +298,70 @@
     
     <div class="cert-item" id="cert-html">
       <h3>HTML Certification</h3>
-      <img src="HCL GUVI Certification - 0b9446710U844d9Mxo.png" alt="HTML Certification">
+      <img src="E:\WEB-PROJECTS\WEB DEVELOPMENT - UDEMY\MYPORTFOLIO\HCL GUVI Certification - 0b9446710U844d9Mxo.png" alt="HTML Certification">
       <p>Certification details and links will go here</p>
     </div>
 
     <div class="cert-item" id="cert-git">
       <h3>Git Certification</h3>
-      <img src="UC-ab1e1a3e-3115-4945-baec-7c4379857934.jpg" alt="Git Certification">
+      <img src="E:\WEB-PROJECTS\WEB DEVELOPMENT - UDEMY\MYPORTFOLIO\UC-ab1e1a3e-3115-4945-baec-7c4379857934.jpg" alt="Git Certification">
       <p>Certification details and links will go here</p>
     </div>
 
     <div class="cert-item" id="cert-github">
       <h3>GitHub Certification</h3>
-      <img src="1737291315994.jpg" alt="GitHub Certification">
+      <img src="certificates/github-cert.jp" alt="GitHub Certification">
       <p>Certification details and links will go here</p>
     </div>
 
     <div class="cert-item" id="cert-python">
       <h3>Python Certification</h3>
-      <img src="1749347208099.jpg" alt="Python Certification">
+      <img src="certificates/python-cert.jpg" alt="Python Certification">
       <p>Certification details and links will go here</p>
     </div>
 
     <div class="cert-item" id="cert-c">
       <h3>C Certification</h3>
-      <img src="1763889636341.jpg" alt="C Certification">
+      <img src="certificates/c-cert.jpg" alt="C Certification">
       <p>Certification details and links will go here</p>
     </div>
 
     <div class="cert-item" id="cert-java">
       <h3>Java Certification</h3>
-      <img src="1763292781528.jpg" alt="Java Certification">
+      <img src="certificates/java-cert.jpg" alt="Java Certification">
       <p>Certification details and links will go here</p>
     </div>
 
     <div class="cert-item" id="cert-ai">
       <h3>Artificial Intelligence Certification</h3>
-      <img src="1754526975845.jpg" alt="Artificial Intelligence Certification">
+      <img src="certificates/ai-cert.jpg" alt="Artificial Intelligence Certification">
       <p>Certification details and links will go here</p>
     </div>
 
     <div class="cert-item" id="cert-problemsolving">
       <h3>Problem Solving Certification</h3>
-      <img src="1733843710667.jpg" alt="Problem Solving Certification">
+      <img src="certificates/problemsolving-cert.jpg" alt="Problem Solving Certification">
       <p>Certification details and links will go here</p>
     </div>
 
     <div class="cert-item" id="cert-logicbuilding">
       <h3>Logic Building Certification</h3>
-      <img src="1737637418122.jpg" alt="Logic Building Certification">
+      <img src="certificates/logicbuilding-cert.jpg" alt="Logic Building Certification">
       <p>Certification details and links will go here</p>
     </div>
 
-   
+    <div class="cert-item" id="cert-communication">
+      <h3>Communication Certification</h3>
+      <img src="certificates/communication-cert.jpg" alt="Communication Certification">
+      <p>Certification details and links will go here</p>
+    </div>
 
-  <!-- CONTACT -->
+    <div class="cert-item" id="cert-teamleadership">
+      <h3>Team Leadership Certification</h3>
+      <img src="certificates/teamleadership-cert.jpg" alt="Team Leadership Certification">
+      <p>Certification details and links will go here</p>
+    </div>
+  </section>
   <div class="contact">
     <h3>CONTACT</h3>
     <a href="https://www.linkedin.com/in/dhanush-dhanush7" target="_blank">LinkedIn</a>
@@ -142,7 +370,12 @@
     <a href="#">Resume</a>
   </div>
 
-  <script src="script.js"></script>
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById("menu");
+      menu.style.display = menu.style.display === "flex" ? "none" : "flex";
+    }
+  </script>
 
 </body>
 </html>
